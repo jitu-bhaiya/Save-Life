@@ -1,0 +1,6 @@
+{
+  "name": "Save Life",
+  "description": "Emergency contact manager and QR code generator for rapid health details access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
